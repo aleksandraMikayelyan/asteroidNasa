@@ -23,7 +23,7 @@ GET /asteroids?days={1–7}
 
 | Parameter | Type    | Required | Description                          |
 |-----------|---------|----------|--------------------------------------|
-| `days`    | Integer | ✅ Yes   | Number of days to look ahead (1 – 7) |
+| `days`    | Integer |  Yes   | Number of days to look ahead (1 – 7) |
 
 ### Example request
 
@@ -56,7 +56,7 @@ curl "http://localhost:8080/asteroids?days=3"
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 src/main/java/com/atmira/asteroids/
@@ -75,7 +75,7 @@ Built following **SOLID principles**: interfaces for `NasaApiClient` and `Astero
 
 ---
 
-## 🧪 Tests
+##  Tests
 
 ```bash
 # Run all tests
